@@ -1,13 +1,20 @@
 <?php
-// Crée la base SQLite : php database/init.php
-$pdo = new PDO('sqlite:' . __DIR__ . '/app.sqlite');
-$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+function dbconnect()
+{
+    static $connect = null;
+    if ($connect === null) {
+        $host = '127.0.0.1';
+        $user = 'moto_user';
+        $pass = 'motdepasse';
+        $db   = 'TP_MOTO';
 
-$pdo->exec('CREATE TABLE IF NOT EXISTS livreurs (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    nom TEXT NOT NULL,
-    prenom TEXT NOT NULL,
-    telephone TEXT NOT NULL
-)');
+        mysqli_report(MYSQLI_REPORT_OFF);
+        $connect = mysqli_connect($host, $user, $pass, $db);
 
-echo "Base créée : database/app.sqlite\n";
+        if (!$connect) {
+            die('Erreur de connexion à la base de données : ' . mysqli_connect_error());
+        }
+        mysqli_set_charset($connect, 'utf8mb4');
+    }
+    return $connect;
+}

@@ -46,28 +46,28 @@
 ## 0. Préparation
 
 
-| ✔   | Tâche                                                                       | Qui       | Statut   | Remarque               |
-| ---- | ---------------------------------------------------------------------------- | --------- | -------- | ---------------------- |
-| [✔] | Dépôt Git créé et partagé avec l'enseignant                             | 4645      | Fait     |                        |
-| [✔] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | 5106      | Fait     |                        |
-| [✔] | Structure MVC en place (`controllers`, `models`, `views`, `config`)          | 5106      | Fait     |                        |
-| [✔] | Connexion à la base configurée et testée                                  | 4645      | À faire |                        |
-| [✔] | Répartition des tâches entre les deux membres du binôme                   | 5106,4645 | À faire | les deux en meme temps |
-| [✔] | Lecture complète du sujet et liste des questions au besoin                  | 5106,4645 | À faire | les deux en meme temps |
+| ✔   | Tâche                                                                       | Qui       | Statut | Remarque               |
+| ---- | ---------------------------------------------------------------------------- | --------- | ------ | ---------------------- |
+| [✔] | Dépôt Git créé et partagé avec l'enseignant                             | 4645      | Fait   |                        |
+| [✔] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | 5106      | Fait   |                        |
+| [✔] | Structure MVC en place (`controllers`, `models`, `views`, `config`)          | 5106      | Fait   |                        |
+| [✔] | Connexion à la base configurée et testée                                  | 4645      | fait   |                        |
+| [✔] | Répartition des tâches entre les deux membres du binôme                   | 5106,4645 | fait   | les deux en meme temps |
+| [✔] | Lecture complète du sujet et liste des questions au besoin                  | 5106,4645 | fait   | les deux en meme temps |
 
 ## 1. Conception de la base de données
 
 
-| ✔  | Tâche                                                                                                 | Qui | Statut   | Remarque |
-| --- | ------------------------------------------------------------------------------------------------------ | --- | -------- | -------- |
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |     | À faire |          |
-| [ ] | Modèle conceptuel de données (MCD) dessiné                                                          |     | À faire |          |
-| [ ] | Modèle logique de données (MLD) rédigé                                                             |     | À faire |          |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  |     | À faire |          |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             |     | À faire |          |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    |     | À faire |          |
-| [ ] | Table des pannes de moto (date de début, date de fin)                                                 |     | À faire |          |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)            |     | À faire |          |
+| ✔   | Tâche                                                                                                 | Qui  | Statut   | Remarque                    |
+| ---- | ------------------------------------------------------------------------------------------------------ | ---- | -------- | --------------------------- |
+| [✔] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | 5126 | fait     | Regle de gestion listee.pdf |
+| [✔] | Modèle conceptuel de données (MCD) dessiné                                                          | 4645 | fait     | schema_coop.svg             |
+| [ ]  | Modèle logique de données (MLD) rédigé                                                             |      | fait     |                             |
+| [✔] | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | 4645 | fait     |                             |
+| [✔] | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | 5106 | fait     |                             |
+| [✔] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | 4645 | fait     |                             |
+| [✔] | Table des pannes de moto (date de début, date de fin)                                                 | 5106 | fait     |                             |
+| []   | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)            |      | À faire |                             |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 

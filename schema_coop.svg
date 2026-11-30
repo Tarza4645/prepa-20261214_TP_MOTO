@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="690" viewBox="0 0 1140 690" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Modèle logique de données - coopérative de livraison à moto</title>
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#444"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="690" fill="#ffffff"/>
+  <text x="30" y="28" font-size="17" font-weight="bold" fill="#222">Modèle logique de données - coopérative de livraison à moto</text>
+
+  <g stroke="#444" stroke-width="1.5" fill="none" marker-end="url(#fl)">
+    <line x1="410" y1="140" x2="250" y2="113"/>
+    <line x1="410" y1="300" x2="250" y2="320"/>
+    <line x1="140" y1="490" x2="140" y2="396"/>
+    <line x1="380" y1="520" x2="250" y2="385"/>
+    <line x1="630" y1="170" x2="800" y2="170"/>
+    <line x1="850" y1="236" x2="800" y2="330"/>
+    <line x1="970" y1="236" x2="1020" y2="330"/>
+  </g>
+
+  <g font-size="12" fill="#333" font-style="italic">
+    <text x="330" y="106" text-anchor="middle">est effectuée par</text>
+    <text x="330" y="332" text-anchor="middle">utilise</text>
+    <text x="150" y="448">immobilise</text>
+    <text x="325" y="440">est fixé pour</text>
+    <text x="715" y="160" text-anchor="middle">parcourt le trajet</text>
+    <text x="808" y="288" text-anchor="end">part du dépôt</text>
+    <text x="1008" y="288">va vers la zone</text>
+  </g>
+
+  <g>
+    <rect x="30" y="50" width="220" height="126" rx="5" fill="#fff" stroke="#185FA5" stroke-width="1.5"/>
+    <path d="M30,80 V55 Q30,50 35,50 H245 Q250,50 250,55 V80 Z" fill="#185FA5"/>
+    <text x="40" y="70" font-size="13" font-weight="bold" fill="#fff">LIVREURS</text>
+    <g font-size="12" fill="#222">
+      <text x="40" y="95">id</text><text x="150" y="95" fill="#777">int</text><text x="240" y="95" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="40" y="117">nom</text><text x="150" y="117" fill="#777">string</text>
+      <text x="40" y="139">prenom</text><text x="150" y="139" fill="#777">string</text>
+      <text x="40" y="161">telephone</text><text x="150" y="161" fill="#777">string</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="30" y="270" width="220" height="126" rx="5" fill="#fff" stroke="#185FA5" stroke-width="1.5"/>
+    <path d="M30,300 V275 Q30,270 35,270 H245 Q250,270 250,275 V300 Z" fill="#185FA5"/>
+    <text x="40" y="290" font-size="13" font-weight="bold" fill="#fff">MOTOS</text>
+    <g font-size="12" fill="#222">
+      <text x="40" y="315">id</text><text x="150" y="315" fill="#777">int</text><text x="240" y="315" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="40" y="337">immatriculation</text><text x="150" y="337" fill="#777">string</text>
+      <text x="40" y="359">marque</text><text x="150" y="359" fill="#777">string</text>
+      <text x="40" y="381">modele</text><text x="150" y="381" fill="#777">string</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="30" y="490" width="220" height="148" rx="5" fill="#fff" stroke="#854F0B" stroke-width="1.5"/>
+    <path d="M30,520 V495 Q30,490 35,490 H245 Q250,490 250,495 V520 Z" fill="#854F0B"/>
+    <text x="40" y="510" font-size="13" font-weight="bold" fill="#fff">PANNES</text>
+    <g font-size="12" fill="#222">
+      <text x="40" y="535">id</text><text x="150" y="535" fill="#777">int</text><text x="240" y="535" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="40" y="557">moto_id</text><text x="150" y="557" fill="#777">int</text><text x="240" y="557" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="40" y="579">date_debut</text><text x="150" y="579" fill="#777">date</text>
+      <text x="40" y="601">date_fin</text><text x="150" y="601" fill="#777">date</text>
+      <text x="40" y="623">description</text><text x="150" y="623" fill="#777">string</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="320" y="520" width="220" height="126" rx="5" fill="#fff" stroke="#854F0B" stroke-width="1.5"/>
+    <path d="M320,550 V525 Q320,520 325,520 H535 Q540,520 540,525 V550 Z" fill="#854F0B"/>
+    <text x="330" y="540" font-size="13" font-weight="bold" fill="#fff">VERSEMENTS_MIN</text>
+    <g font-size="12" fill="#222">
+      <text x="330" y="565">id</text><text x="440" y="565" fill="#777">int</text><text x="530" y="565" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="330" y="587">moto_id</text><text x="440" y="587" fill="#777">int</text><text x="530" y="587" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="330" y="609">date_effectif</text><text x="440" y="609" fill="#777">date</text>
+      <text x="330" y="631">montant</text><text x="440" y="631" fill="#777">decimal</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="410" y="110" width="220" height="236" rx="5" fill="#fff" stroke="#0F6E56" stroke-width="1.5"/>
+    <path d="M410,140 V115 Q410,110 415,110 H625 Q630,110 630,115 V140 Z" fill="#0F6E56"/>
+    <text x="420" y="130" font-size="13" font-weight="bold" fill="#fff">TOURNEES</text>
+    <g font-size="12" fill="#222">
+      <text x="420" y="155">id</text><text x="530" y="155" fill="#777">int</text><text x="620" y="155" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="420" y="177">moto_id</text><text x="530" y="177" fill="#777">int</text><text x="620" y="177" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="420" y="199">livreur_id</text><text x="530" y="199" fill="#777">int</text><text x="620" y="199" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="420" y="221">depot_id</text><text x="530" y="221" fill="#777">int</text><text x="620" y="221" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="420" y="243">zone_id</text><text x="530" y="243" fill="#777">int</text><text x="620" y="243" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="420" y="265">debut</text><text x="530" y="265" fill="#777">datetime</text>
+      <text x="420" y="287">fin</text><text x="530" y="287" fill="#777">datetime</text>
+      <text x="420" y="309">recette</text><text x="530" y="309" fill="#777">decimal</text>
+      <text x="420" y="331">carburant</text><text x="530" y="331" fill="#777">decimal</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="800" y="110" width="220" height="126" rx="5" fill="#fff" stroke="#0F6E56" stroke-width="1.5"/>
+    <path d="M800,140 V115 Q800,110 805,110 H1015 Q1020,110 1020,115 V140 Z" fill="#0F6E56"/>
+    <text x="810" y="130" font-size="13" font-weight="bold" fill="#fff">DISTANCES</text>
+    <g font-size="12" fill="#222">
+      <text x="810" y="155">id</text><text x="920" y="155" fill="#777">int</text><text x="1010" y="155" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="810" y="177">depot_id</text><text x="920" y="177" fill="#777">int</text><text x="1010" y="177" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="810" y="199">zone_id</text><text x="920" y="199" fill="#777">int</text><text x="1010" y="199" text-anchor="end" font-size="11" font-weight="bold" fill="#1f6fb2">FK</text>
+      <text x="810" y="221">distance_km</text><text x="920" y="221" fill="#777">decimal</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="690" y="330" width="180" height="82" rx="5" fill="#fff" stroke="#185FA5" stroke-width="1.5"/>
+    <path d="M690,360 V335 Q690,330 695,330 H865 Q870,330 870,335 V360 Z" fill="#185FA5"/>
+    <text x="700" y="350" font-size="13" font-weight="bold" fill="#fff">DEPOTS</text>
+    <g font-size="12" fill="#222">
+      <text x="700" y="375">id</text><text x="770" y="375" fill="#777">int</text><text x="860" y="375" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="700" y="397">nom</text><text x="770" y="397" fill="#777">string</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="930" y="330" width="180" height="82" rx="5" fill="#fff" stroke="#185FA5" stroke-width="1.5"/>
+    <path d="M930,360 V335 Q930,330 935,330 H1105 Q1110,330 1110,335 V360 Z" fill="#185FA5"/>
+    <text x="940" y="350" font-size="13" font-weight="bold" fill="#fff">ZONES</text>
+    <g font-size="12" fill="#222">
+      <text x="940" y="375">id</text><text x="1010" y="375" fill="#777">int</text><text x="1100" y="375" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="940" y="397">nom</text><text x="1010" y="397" fill="#777">string</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="800" y="520" width="220" height="126" rx="5" fill="#fff" stroke="#854F0B" stroke-width="1.5"/>
+    <path d="M800,550 V525 Q800,520 805,520 H1015 Q1020,520 1020,525 V550 Z" fill="#854F0B"/>
+    <text x="810" y="540" font-size="13" font-weight="bold" fill="#fff">PARAMETRES_SALAIRE</text>
+    <g font-size="12" fill="#222">
+      <text x="810" y="565">id</text><text x="920" y="565" fill="#777">int</text><text x="1010" y="565" text-anchor="end" font-size="11" font-weight="bold" fill="#a05a00">PK</text>
+      <text x="810" y="587">date_effectif</text><text x="920" y="587" fill="#777">date</text>
+      <text x="810" y="609">taux_bas</text><text x="920" y="609" fill="#777">decimal</text>
+      <text x="810" y="631">taux_haut</text><text x="920" y="631" fill="#777">decimal</text>
+    </g>
+    <text x="800" y="668" font-size="12" font-style="italic" fill="#555">Table autonome : barème global, sans liaison</text>
+  </g>
+
+  <g font-size="12" fill="#333">
+    <rect x="690" y="455" width="14" height="14" fill="#185FA5"/><text x="710" y="467">Références</text>
+    <rect x="790" y="455" width="14" height="14" fill="#0F6E56"/><text x="810" y="467">Trajets</text>
+    <rect x="880" y="455" width="14" height="14" fill="#854F0B"/><text x="900" y="467">Historiques</text>
+    <text x="690" y="490" font-size="11" fill="#555">Flèche : de la table qui porte la clé étrangère vers la table référencée</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozMTE2ZjM4Yy1jM2Y0LTRmZDQtYTQwMC0xOTczZjQ1Mjk1MDIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOOWIfWu1TzrmURM4VRXPMsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1ZDQzNTZhOC01YzdhLTQ4OTYtYjRmOS1kOGZhZjg1YTQ4ZTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoph8qzSEgTqFanx2GJ+rh5wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggZWRPK7dhmLXGyqrM/mQsTXwRtmyROb4F70NeCvHOR7CkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaDu9o+rft3OdM761SP3n+0kAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJ2aVjfFmsUKWhPp9lDYFWUfVdNT/9fN4WrvwWENgRB3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GShJZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjMxMTZmMzhjLWMzZjQtNGZkNC1hNDAwLTE5NzNmNDUyOTUwMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjlhYmVjZmI0LWZmNzQtNGQ0Mi05ZWFhLTkxYzE4NzM1Nzg3Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBlZE8rt2GYtcbKqsz+ZCxNfBG2bJE5vgXvQ14K8c5HsKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggehed2kiSzzdWslkiWAKjjvy7H3Qu3n8nzn4JQALjUCeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGJAnvWalyODZWKB7MfWx+vnMSHpEBwZ4NYjOwYzL1jV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQB3XDXmxvpSCDO24ygG73d+j9NJb1diKDU8b9c2JGQ2NqUQFtQmUktGeLI82l4MIgokudZRkGJDmFFB7t/Tylrw=</c2pa:manifest></metadata></svg>
